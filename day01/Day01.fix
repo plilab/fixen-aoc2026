@@ -1,0 +1,8 @@
+module Day01 where
+
+rel Greeting : String
+
+rule hello:
+  |- Greeting "Hello, world!"
+
+query greetings : Greeting -

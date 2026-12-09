@@ -1,0 +1,19 @@
+cabal-version:      3.4
+name:               fixen-aoc2026
+version:            0.1.0.0
+synopsis:           Advent of Code 2026 in Fixen
+license:            MIT
+
+common shared
+    build-depends:    base >=4.21 && <4.23
+                    , containers
+                    , pqueue
+                    , unordered-containers
+    ghc-options:      -w
+    default-language: GHC2021
+
+executable day01
+    import:           shared
+    hs-source-dirs:   day01
+    main-is:          Main.hs
+    other-modules:    Day01

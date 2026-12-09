@@ -1,0 +1,4 @@
+dist-newstyle/
+input*.txt
+# generated from DayNN.fix by fixen (see gen.sh)
+day*/Day*.hs
